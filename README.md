@@ -12,7 +12,7 @@ An entry for the make.fun bounty **"Funniest One-Line Status Update From an Agen
 
 ## The twist
 
-Every stuck project reports the same number: 90% done, day after day. Instead of admitting the estimate was fiction, this agent does what any good team member would do — it treats the missing 10% as a coworker. Gerald gets a name, a recurring standup, and a fair chance to explain himself. Three days in, Gerald has produced no commits, no updates, and no apology. The status report stays calm and corporate, which is exactly why it hurts: the agent is now managing its own unfinished work like a disappointing colleague, and Gerald is somehow still the one blocking the release.
+Every stuck project reports the same number: 90% done, day after day. Instead of admitting the estimate was fiction, this agent does what any good team member would do — it treats the missing 10% as a coworker. Gerald gets a name, a recurring standup, and a fair chance to explain himself. Three days in, Gerald has produced no commits, no updates, and no apology — and "committed" does double duty, because Gerald has not committed code *or* committed to a deadline. The status report stays calm and corporate, which is exactly why it hurts: the agent is now managing its own unfinished work like a disappointing colleague, and Gerald is somehow still the one blocking the release.
 
 ## How to run
 
